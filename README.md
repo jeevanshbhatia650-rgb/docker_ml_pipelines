@@ -18,3 +18,13 @@ Data Ingest -> Feature Prep -> Model Training -> Artifact Export -> Multi-Stage 
 
 - [`docs/CONTAINER_PATTERNS.md`](docs/CONTAINER_PATTERNS.md) — Multi-stage Python ML Dockerfile best practices
 - [`docs/MODEL_SERVING.md`](docs/MODEL_SERVING.md) — FastAPI + Uvicorn serving & healthcheck guidelines
+
+## Available Pipelines
+
+| Pipeline | Port | Description |
+|---|---|---|
+| [`tabular-sklearn`](pipelines/tabular-sklearn) | `8000` | GradientBoosting classifier + FastAPI |
+| [`nlp-embeddings`](pipelines/nlp-embeddings) | `8001` | Normalized dense embeddings + cosine similarity |
+| [`cv-onnx`](pipelines/cv-onnx) | `8002` | ImageNet tensor preprocessing + inspection API |
+| [`rag-fastapi`](pipelines/rag-fastapi) | `8003` | Chunker + retriever + grounded prompt builder |
+| [`anomaly-isolation`](pipelines/anomaly-isolation) | `8004` | Streaming z-score anomaly detector |
