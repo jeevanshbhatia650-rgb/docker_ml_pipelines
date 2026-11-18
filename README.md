@@ -28,3 +28,9 @@ Data Ingest -> Feature Prep -> Model Training -> Artifact Export -> Multi-Stage 
 | [`cv-onnx`](pipelines/cv-onnx) | `8002` | ImageNet tensor preprocessing + inspection API |
 | [`rag-fastapi`](pipelines/rag-fastapi) | `8003` | Chunker + retriever + grounded prompt builder |
 | [`anomaly-isolation`](pipelines/anomaly-isolation) | `8004` | Streaming z-score anomaly detector |
+
+## Quick Start
+
+```bash
+docker compose up --build
+```
